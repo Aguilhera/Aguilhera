@@ -1,15 +1,43 @@
-# 💫 About Me:
-Sou formada em Engenharia de Produção e atualmente trabalho como Data Analyst na Panvel, empresa do varejo farmacêutico com operação omnichannel, integrando lojas físicas e e-commerce. No momento, minha principal atuação é no desenvolvimento de um produto de dados na área de precificação estratégica. Esta aplicação conecta modelos analíticos aos canais digitais da empresa (site e app), permitindo decisões de pricing mais rápidas, seguras.<br><br>Tenho experiência em projetos de dados de ponta a ponta, com domínio de Terraform, AWS (Lambda, API Gateway, S3), PySpark, Python e SQL. Minhas habilidades analíticas me permitem integrar visão de negócio com conhecimento técnico, desenvolvendo soluções escaláveis, robustas e com foco em performance.<br><br>Sou movida por desafios que unam dados, engenharia e impacto real. Atualmente, venho aprofundando meus conhecimentos em DataOps, com foco em automação de pipelines, versionamento, boas práticas de deploy e confiabilidade de processos.
+# Rafaela Aguilhera
 
+**Software Developer | Python · FastAPI · AWS**
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/aguilhera/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:antunesaguilhera@gmail.com) 
+I build applications, APIs, and data products. My background in data analytics and Production Engineering helps me connect business needs with software implementation.
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![Gunicorn](https://img.shields.io/badge/gunicorn-%298729.svg?style=for-the-badge&logo=gunicorn&logoColor=white) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Aguilhera&theme=nord&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Aguilhera&theme=nord&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Aguilhera&theme=nord&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+At **Grupo Panvel**, I work on a strategic pricing platform that brings together React and Angular applications, FastAPI services, and Python pipelines on AWS.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+[LinkedIn](https://www.linkedin.com/in/aguilhera/) · [Email](mailto:antunesaguilhera@gmail.com)
+
+## Experience
+
+- **Backend and integrations:** Python applications, REST APIs, and integrations between internal and external systems.
+- **Cloud:** AWS Lambda, API Gateway, S3, and infrastructure provisioning with Terraform.
+- **Data:** SQL, PostgreSQL, Amazon Redshift, and data transformation with PySpark.
+- **Web applications:** React and Angular interfaces connected to backend services.
+
+My career has progressed from business intelligence and data analysis to software development. I bring that understanding of data and business processes into the applications I build.
+
+## Current focus
+
+I am developing my skills in **applied AI and backend engineering**, with an emphasis on:
+
+- Integrating language models into useful applications.
+- Testing software and evaluating the quality of AI outputs.
+- Handling failures and making systems easier to operate.
+- Documenting technical decisions and building reproducible projects.
+
+---
+
+<details>
+<summary><strong>Em português</strong></summary>
+
+### Sobre mim
+
+Sou desenvolvedora de software na **Panvel**, com experiência em aplicações, APIs e produtos de dados. Sou formada em Engenharia de Produção e minha trajetória passou por BI e análise de dados até chegar ao desenvolvimento de software.
+
+Atuo em uma plataforma de precificação estratégica que integra interfaces em React e Angular, serviços em FastAPI e pipelines em Python e AWS. Minha experiência inclui APIs REST, AWS Lambda, API Gateway, S3, Terraform, SQL e PySpark.
+
+Estou aprofundando meus conhecimentos em **backend e IA aplicada**, com foco em aplicações testáveis, avaliação de resultados e tratamento de falhas.
+
+</details>
+
